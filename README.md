@@ -2,7 +2,17 @@
 
 Aplikasi web manajemen kos modern berbasis **Laravel 12**, **Laravel Breeze (Blade)**, **Tailwind CSS**, dan **MySQL**. Sistem ini dirancang untuk memudahkan pemilik kos dalam mengelola kamar, data penghuni, kontrak sewa, penerbitan tagihan otomatis, verifikasi pembayaran, serta pelaporan keuangan.
 
-Proyek ini dikerjakan sebagai **tugas kelompok** mata kuliah.
+Proyek ini dikembangkan sebagai **tugas kelompok** mata kuliah **Pemrograman Web II** di **Universitas Pamulang**.
+
+- **Dosen Pengampu**: Septa, S.Kom., M.Kom.
+
+---
+
+## 🎬 Video Demo
+
+Tonton demo aplikasi di YouTube: **[https://youtu.be/sCcS1R7G7Xc](https://youtu.be/sCcS1R7G7Xc)**
+
+[![Video Demo Aplikasi Manajemen Kos](https://img.youtube.com/vi/sCcS1R7G7Xc/hqdefault.jpg)](https://youtu.be/sCcS1R7G7Xc)
 
 ---
 
