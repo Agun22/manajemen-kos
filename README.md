@@ -2,6 +2,18 @@
 
 Aplikasi web manajemen kos modern berbasis **Laravel 12**, **Laravel Breeze (Blade)**, **Tailwind CSS**, dan **MySQL**. Sistem ini dirancang untuk memudahkan pemilik kos dalam mengelola kamar, data penghuni, kontrak sewa, penerbitan tagihan otomatis, verifikasi pembayaran, serta pelaporan keuangan.
 
+Proyek ini dikerjakan sebagai **tugas kelompok** mata kuliah.
+
+---
+
+## 👥 Anggota Kelompok
+
+| No | Nama |
+|---|---|
+| 1 | Agun Afriansah |
+| 2 | Deni Romansyah |
+| 3 | Firman Alfarezi |
+
 ---
 
 ## 🛠️ Stack Teknologi
@@ -37,12 +49,30 @@ Password untuk seluruh akun demo: `password`
 - XAMPP dengan Apache & MySQL berjalan
 - PHP versi 8.2+ dengan ekstensi `pdo_mysql`, `gd`, `intl`, `mbstring`, `fileinfo`, `zip` aktif di `php.ini`
 - Composer dan Node.js terinstal
+- Git terinstal
 
-### 2. Setup Database
+### 2. Clone Repository & Install Dependency
+Buka terminal di folder `C:\xampp\htdocs`, lalu jalankan:
+```powershell
+git clone https://github.com/Agun22/manajemen-kos.git
+cd manajemen-kos
+
+# Install dependency PHP & JavaScript
+composer install
+npm install
+
+# Salin file environment & generate APP_KEY
+copy .env.example .env
+php artisan key:generate
+```
+
+> **Catatan:** File `.env.example` bawaan menggunakan `DB_CONNECTION=sqlite`. Ubah pengaturan database di file `.env` menjadi MySQL seperti pada langkah 4.
+
+### 3. Setup Database
 1. Buka browser ke **phpMyAdmin**: `http://localhost/phpmyadmin`
 2. Buat database baru bernama: `kos_db` dengan collation `utf8mb4_unicode_ci`
 
-### 3. Konfigurasi Environment & Migrasi
+### 4. Konfigurasi Environment & Migrasi
 Buka terminal PowerShell di folder project (`C:\xampp\htdocs\manajemen-kos`):
 ```powershell
 # 1. Pastikan file .env sudah menggunakan database kos_db:
@@ -63,7 +93,7 @@ php artisan storage:link
 npm run build
 ```
 
-### 4. Menjalankan Aplikasi
+### 5. Menjalankan Aplikasi
 Jalankan server development Laravel:
 ```powershell
 php artisan serve
